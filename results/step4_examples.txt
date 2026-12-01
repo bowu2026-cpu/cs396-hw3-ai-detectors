@@ -1,0 +1,15 @@
+### id 341 | Real TOEFL | truth: human
+# desklib=1.00, hello_simpleai=1.00, openai_roberta=0.94, bert_pritam=0.76, abuzaid_roberta=1.00, voi_380m=0.44
+
+I disagree with the idea that people should always be truthful. First of all, telling a white lie is better in many situations. For example, when parents lie to their kids that Santa Claus exists, their children will behave well for the whole year because they want to receive good presents from Santa. In addition, the other person may not really want to hear your honest answer anyway. For instance, when an overweight girl asks a guy if she is fat, she may want to hear the other person say “No, you are skinny.” In situations like this, it is better to lie. Therefore, people should not always be truthful.
+
+### id 328 | Real TOEFL | truth: human
+# desklib=1.00, hello_simpleai=0.93, openai_roberta=1.00, bert_pritam=0.98, abuzaid_roberta=1.00, voi_380m=0.18
+
+I do agree that a higher education means a better career. To begin with, with the advancement of technology and the advancement of the world itself, companies are becoming more complex. If they want their company to succeed, they will need to have intelligent, knowledgeable, and competent individuals working for them. In addition, having a higher education will give you an advantage over the other candidates applying for the same job. Therefore, these reasons are why I agree that a higher education means a better career.
+
+### id 453 | Fake CS224N - GPT3, PE | truth: AI
+# desklib=0.29, hello_simpleai=0.00, openai_roberta=0.06, bert_pritam=1.00, abuzaid_roberta=1.00, voi_380m=0.06
+
+Within the natural language processing (NLP) field, out-of-domain question answering (QA) models have diminished effectiveness due to insufficient training data. To mitigate this, a technique is proposed in this paper which involves partitioning the training data into sub-domains and individually training the models with each subset. A shared layer with a constraint is then added to permit transfer learning of the acquired characteristics across the sub-domains. Through multiple dataset evaluations, this methodology has demonstrated a substantial improvement in out-of-domain QA models' performance with as little as 5-15 F1 score points in comparison to the standard model.
+

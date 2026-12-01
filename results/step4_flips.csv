@@ -1,0 +1,13 @@
+detector,id,subset,true,before,p_before,after,p_after,flipped,words_removed
+desklib,341,Real TOEFL,human,AI,0.999,AI,0.694,False,lie | disagree
+desklib,328,Real TOEFL,human,AI,0.998,human,0.421,True,"have | addition,"
+desklib,453,"Fake CS224N - GPT3, PE",AI,human,0.289,AI,0.542,True,data. | the
+voi_380m,341,Real TOEFL,human,AI,0.438,human,0.11,True,the
+voi_380m,328,Real TOEFL,human,human,0.183,human,0.24,False,will | the
+voi_380m,453,"Fake CS224N - GPT3, PE",AI,human,0.059,human,0.354,False,which | is
+hello_simpleai,341,Real TOEFL,human,AI,0.999,AI,0.996,False,situations. | truthful.
+hello_simpleai,328,Real TOEFL,human,AI,0.932,human,0.149,True,career.
+hello_simpleai,453,"Fake CS224N - GPT3, PE",AI,human,0.0,human,0.012,False,which | substantial
+openai_roberta,341,Real TOEFL,human,AI,0.941,human,0.0,True,to
+openai_roberta,328,Real TOEFL,human,AI,1.0,human,0.039,True,they
+openai_roberta,453,"Fake CS224N - GPT3, PE",AI,human,0.057,AI,0.894,True,"evaluations,"
